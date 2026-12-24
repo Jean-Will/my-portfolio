@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import "./Projects.css";
 import telhasCleanImage from '../../../../assets/Images/L800x800.jpg'; // Imagem do projeto Telhas Clean
+import impermais from '../../../../../src/assets/Images/imper+.jpeg';
 
 
 
@@ -31,6 +32,19 @@ const projects: Project[] = [
     status: "Completed",
     image: telhasCleanImage, // Usando a imagem importada
     liveUrl: "https://telhasclean.pt",
+  } ,
+
+    {
+    id: 2,
+    title: "Landing Page Empresarial",
+    description:
+      "Modernization of an existing institutional website, updating its design and structure to provide a more modern, intuitive, and user-friendly experience",
+    category: "Clientes",
+    technologies: ["React", "TypeScript"," SEO","Claude"],
+    year: "2026",
+    status: "Completed",
+    image: impermais, // Usando a imagem importada
+    liveUrl: "https://impermais.pt/",
   } ,
  
 

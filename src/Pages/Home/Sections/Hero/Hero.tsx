@@ -3,7 +3,7 @@ import jw1 from "../../../../assets/Images/Jw1.jpeg";
 import DownloadIcon from "@mui/icons-material/Download";
 import EmailIcon from "@mui/icons-material/Email";
 import { useState, useEffect } from "react";
-import ENG_JeanWill from "../../../../assets/Pdf/JeanWill_CV_062026_Eng.pdf";
+import ENG_JeanWill from "../../../../assets/Pdf/JeanWill_CV_012027_Eng.pdf";
 
 const Hero = () => {
   const [typedText, setTypedText] = useState("");
