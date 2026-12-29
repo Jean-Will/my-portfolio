@@ -5,7 +5,7 @@ import impermais from '../../../../../src/assets/Images/imper+.jpeg';
 
 
 
-type ProjectCategory = "Todos" | "Clientes" | "Estudos";
+type ProjectCategory = "All" | "Clients" | "Study";
 
 interface Project {
   id: number;
@@ -26,7 +26,7 @@ const projects: Project[] = [
     title: "Landing Page Empresarial",
     description:
       "An institutional website developed to showcase a company's services, unique features, and contact information.",
-    category: "Clientes",
+    category: "Clients",
     technologies: ["React", "TypeScript", "DNS", "Hosting"," SEO","SSL"],
     year: "2026",
     status: "Completed",
@@ -39,7 +39,7 @@ const projects: Project[] = [
     title: "Landing Page Empresarial",
     description:
       "Modernization of an existing institutional website, updating its design and structure to provide a more modern, intuitive, and user-friendly experience",
-    category: "Clientes",
+    category: "Clients",
     technologies: ["React", "TypeScript"," SEO","Claude"],
     year: "2026",
     status: "Completed",
@@ -52,10 +52,10 @@ const projects: Project[] = [
 
 function Projects() {
   const [activeCategory, setActiveCategory] =
-    useState<ProjectCategory>("Todos");
+    useState<ProjectCategory>("All");
 
   const filteredProjects = useMemo(() => {
-    if (activeCategory === "Todos") {
+    if (activeCategory === "All") {
       return projects;
     }
 
@@ -128,7 +128,7 @@ function Projects() {
         </div>
 
         <div className="projects-filters" aria-label="Filtros de projetos">
-          {(["Todos", "Clientes", "Estudos"] as ProjectCategory[]).map(
+          {(["All", "Clients", "Study"] as ProjectCategory[]).map(
             (category) => (
               <button
                 key={category}
