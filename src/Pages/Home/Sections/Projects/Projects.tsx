@@ -40,11 +40,50 @@ const projects: Project[] = [
     description:
       "Modernization of an existing institutional website, updating its design and structure to provide a more modern, intuitive, and user-friendly experience",
     category: "Clients",
-    technologies: ["React", "TypeScript"," SEO","Claude"],
+    technologies: ["React", "TypeScript"," SEO","Claude","CI/CD"],
     year: "2026",
     status: "Completed",
     image: impermais, // Usando a imagem importada
     liveUrl: "https://impermais.pt/",
+  } ,
+
+      {
+    id: 3,
+    title: "For APP Mobile",
+    description:
+      "",
+    category: "Clients",
+    technologies: ["React-native", "TypeScript"," SEO","Claude","Hosting","CI/CD"],
+    year: "2026",
+    status: "Completed",
+    image: "", // Usando a imagem importada
+    liveUrl: "https://fortyfit.pt/",
+  } ,
+
+      {
+    id: 4,
+    title: "For APP Mobile",
+    description:
+      "",
+    category: "Clients",
+    technologies: ["React-native", "TypeScript"," SEO","Claude","Hosting","CI/CD"],
+    year: "2026",
+    status: "Completed",
+    image: "", // Usando a imagem importada
+    liveUrl: "https://app.morabarber.pt/",
+  } ,
+
+      {
+    id: 5,
+    title: "Course Project at CINEL",
+    description:
+      "The Project join is the most skill that I learn in this course",
+    category: "Study",
+    technologies: ["HTML", "CSS","JavaScript","Node.js","Express","MySql","SEO","Hosting","CI/CD"],
+    year: "2026",
+    status: "Completed",
+    image: "", // Usando a imagem importada
+    liveUrl: "https://teamsquad.alwaysdata.net/",
   } ,
  
 
