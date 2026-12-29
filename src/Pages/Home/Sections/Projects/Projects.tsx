@@ -4,6 +4,7 @@ import telhasCleanImage from '../../../../assets/Images/L800x800.jpg'; // Imagem
 import impermais from '../../../../../src/assets/Images/imper+.jpeg';
 import morabarber from '../../../../../src/assets/Images/MÔRÂ-Barber.jpeg';
 import fortyfit from '../../../../../src/assets/Images/FortyFit.jpeg';
+import teamsquad from '../../../../assets/Images/TeamSquad.png';
 
 
 
@@ -84,7 +85,7 @@ const projects: Project[] = [
     technologies: ["HTML", "CSS","JavaScript","Node.js","Express","MySql","SEO","Hosting","CI/CD"],
     year: "2026",
     status: "Completed",
-    image: "", // Usando a imagem importada
+    image: teamsquad, // Usando a imagem importada
     liveUrl: "https://teamsquad.alwaysdata.net/",
   } ,
  
