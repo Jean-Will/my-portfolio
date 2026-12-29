@@ -2,6 +2,8 @@ import { useMemo, useState } from "react";
 import "./Projects.css";
 import telhasCleanImage from '../../../../assets/Images/L800x800.jpg'; // Imagem do projeto Telhas Clean
 import impermais from '../../../../../src/assets/Images/imper+.jpeg';
+import morabarber from '../../../../../src/assets/Images/MÔRÂ-Barber.jpeg';
+import fortyfit from '../../../../../src/assets/Images/FortyFit.jpeg';
 
 
 
@@ -56,7 +58,7 @@ const projects: Project[] = [
     technologies: ["React-native", "TypeScript"," SEO","Claude","Hosting","CI/CD"],
     year: "2026",
     status: "Completed",
-    image: "", // Usando a imagem importada
+    image: fortyfit, // Usando a imagem importada
     liveUrl: "https://fortyfit.pt/",
   } ,
 
@@ -69,7 +71,7 @@ const projects: Project[] = [
     technologies: ["React-native", "TypeScript"," SEO","Claude","Hosting","CI/CD"],
     year: "2026",
     status: "Completed",
-    image: "", // Usando a imagem importada
+    image: morabarber, // Usando a imagem importada
     liveUrl: "https://app.morabarber.pt/",
   } ,
 
