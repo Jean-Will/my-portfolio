@@ -73,7 +73,7 @@ const projects: Project[] = [
     year: "2026",
     status: "Completed",
     image: morabarber, // Usando a imagem importada
-    liveUrl: "https://app.morabarber.pt/",
+    liveUrl: "https://morabarber.pt/",
   } ,
 
       {
